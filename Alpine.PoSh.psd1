@@ -73,7 +73,7 @@ FunctionsToExport = @(
     "Get-AlpineBoxIsoChecksum",
     "Get-AlpineBoxIsoUrl",
     "Get-AlpineVersion"
-    "Get-ApkCommand",
+    "New-ApkCommand",
     "New-AlpineMotd",
     "New-AlpineRepository"
 )

@@ -5,7 +5,7 @@ enum ApkAction {
     Remove
 }
 
-function Get-ApkCommand {
+function New-ApkCommand {
     [CmdletBinding()]
     param(
         [ApkAction[]] $Action,
@@ -66,7 +66,7 @@ function Get-ApkCommand {
                 $command -join " "
             }
             default {
-                throw "Get-ApkCommand > Action '$currentAction' is not yet implemented."
+                throw "New-ApkCommand > Action '$currentAction' is not yet implemented."
             }
         }
     }
