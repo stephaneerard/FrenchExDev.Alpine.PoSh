@@ -11,7 +11,12 @@ env
 source /etc/os-release
 
 cat <<EOT> /etc/motd
-$($(write-ascii "Alpine Linux") -Join [System.Environment]::NewLine)
+        _         _                  _  _
+  __ _ | | _ __  (_) _ __    ___    | |(_) _ __   _   _ __  __
+ / _' || || '_ \ | || '_ \  / _ \   | || || '_ \ | | | |\ \/ /
+| (_| || || |_) || || | | ||  __/   | || || | | || |_| | >  <
+ \__,_||_|| .__/ |_||_| |_| \___|   |_||_||_| |_| \__,_|/_/\_\
+          |_|
 
 Alpine `${VERSION_ID}
 EOT
