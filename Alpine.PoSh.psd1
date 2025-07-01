@@ -24,10 +24,10 @@ GUID = 'ec5985b0-015c-426c-a127-94374c3e0efe'
 Author = 'Stéphane Erard'
 
 # Company or vendor of this module
-CompanyName = 'FrenchexDev'
+CompanyName = 'FrenchExDev'
 
 # Copyright statement for this module
-Copyright = '(c) FrenchexDev. All rights reserved.'
+Copyright = '(c) FrenchExDev. All rights reserved.'
 
 # Description of the functionality provided by this module
 # Description = ''
@@ -70,19 +70,21 @@ Copyright = '(c) FrenchexDev. All rights reserved.'
 
 # Functions to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no functions to export.
 FunctionsToExport = @(
-    "Get-AlpineBoxIsoChecksum",
-    "Get-AlpineBoxIsoUrl",
+    "Get-AlpineBoxIsoChecksum"
+    "Get-AlpineBoxIsoUrl"
     "Get-AlpineVersion"
-    "New-ApkCommand",
-    "New-AlpineMotd",
+    "New-AlpineMotd"
     "New-AlpineRepository"
+    "New-ApkCommand"
 )
 
 # Cmdlets to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no cmdlets to export.
 CmdletsToExport = @()
 
 # Variables to export from this module
-VariablesToExport = '*'
+VariablesToExport = @(
+    "AlpineSymbols"
+)
 
 # Aliases to export from this module, for best performance, do not use wildcards and do not delete the entry, use an empty array if there are no aliases to export.
 AliasesToExport = @()
